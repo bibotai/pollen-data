@@ -1,7 +1,7 @@
 {
   "city": "西安",
-  "date": "2026-11-28",
-  "pollen_concentration": 3.0,
+  "date": "2026-11-29",
+  "pollen_concentration": 2.9,
   "concentration_unit": "粒/m³",
   "level": "低",
   "categories": {
@@ -9,31 +9,26 @@
     "grass": "低",
     "weed": "低"
   },
-  "active_species": 4,
+  "active_species": 3,
   "main_allergens": [
     {
-      "name": "地中海柏木",
+      "name": "欧洲榛",
       "peak": 1.1,
       "level": "低"
     },
     {
-      "name": "欧洲榛",
+      "name": "地中海柏木",
       "peak": 1.0,
       "level": "低"
     },
     {
       "name": "三裂叶豚草",
-      "peak": 0.7,
-      "level": "低"
-    },
-    {
-      "name": "银胶菊",
       "peak": 0.6,
       "level": "低"
     }
   ],
   "advice": "花粉浓度低，症状不太可能出现，可正常户外活动",
-  "summary": "西安花粉浓度低(3.0粒/m³)",
+  "summary": "西安花粉浓度低(2.9粒/m³)",
   "source": {
     "name": "pollencount.org",
     "platform": "网页API",
@@ -43,25 +38,9 @@
   "data_quality": {
     "pollencount": {
       "status": "OK",
-      "concentration": 3.0,
-      "unit": "粒/m³",
+      "concentration": 2.9,
       "issue": null
-    },
-    "qinshi": {
-      "status": "SKIP",
-      "concentration": null,
-      "issue": "P1正常未抓取"
-    },
-    "fendu": {
-      "status": "SKIP",
-      "concentration": null,
-      "issue": "P1正常未抓取"
-    },
-    "tuxm": {
-      "status": "SKIP",
-      "concentration": null,
-      "issue": "P1正常未抓取"
     }
   },
-  "pushed_at": "2026-11-28T10:10:54.334004+08:00"
+  "pushed_at": "2026-11-29T10:11:28.966787+08:00"
 }
