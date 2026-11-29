@@ -1,6 +1,6 @@
 {
   "city": "北京",
-  "date": "2026-11-28",
+  "date": "2026-11-29",
   "pollen_concentration": 0.6,
   "concentration_unit": "粒/m³",
   "level": "低",
@@ -23,24 +23,8 @@
     "pollencount": {
       "status": "OK",
       "concentration": 0.6,
-      "unit": "粒/m³",
       "issue": null
-    },
-    "qinshi": {
-      "status": "SKIP",
-      "concentration": null,
-      "issue": "P1正常未抓取"
-    },
-    "fendu": {
-      "status": "SKIP",
-      "concentration": null,
-      "issue": "P1正常未抓取"
-    },
-    "tuxm": {
-      "status": "SKIP",
-      "concentration": null,
-      "issue": "P1正常未抓取"
     }
   },
-  "pushed_at": "2026-11-28T10:10:51.820380+08:00"
+  "pushed_at": "2026-11-29T10:11:26.984111+08:00"
 }
