@@ -1,6 +1,6 @@
 {
   "city": "北京",
-  "date": "2026-12-05",
+  "date": "2026-12-06",
   "pollen_concentration": 0.6,
   "concentration_unit": "粒/m³",
   "level": "低",
@@ -10,25 +10,9 @@
     "weed": "低"
   },
   "active_species": 0,
-  "main_allergens": [
-    {
-      "name": "地中海柏木",
-      "peak": 0.4,
-      "level": "低"
-    },
-    {
-      "name": "猪毛菜",
-      "peak": 0.1,
-      "level": "低"
-    },
-    {
-      "name": "墙草",
-      "peak": 0.1,
-      "level": "低"
-    }
-  ],
-  "advice": "花粉浓度低，过敏人群可正常户外活动；敏感人群外出可适当防护，回家洗手洗脸。",
-  "summary": "北京冬季花粉寥寥，浓度 0.6 粒/m³ 属低水平，过敏人群无忧。",
+  "main_allergens": [],
+  "advice": "花粉浓度低，症状不太可能出现，可正常户外活动",
+  "summary": "北京花粉浓度低(0.6粒/m³)",
   "source": {
     "name": "pollencount.org",
     "platform": "网页API",
@@ -37,22 +21,10 @@
   },
   "data_quality": {
     "pollencount": {
-      "status": "ok",
-      "value": 0.6,
-      "quality": "高"
-    },
-    "qinshi": {
-      "status": "skip",
-      "quality": "P1成功未回落"
-    },
-    "fendu": {
-      "status": "skip",
-      "quality": "P1成功未回落"
-    },
-    "tuxm": {
-      "status": "skip",
-      "quality": "P1成功未回落"
+      "status": "OK",
+      "concentration": 0.6,
+      "issue": null
     }
   },
-  "pushed_at": "2026-12-05T10:11:33.116084+08:00"
+  "pushed_at": "2026-12-06T10:11:30.782341+08:00"
 }
