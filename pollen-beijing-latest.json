@@ -1,6 +1,6 @@
 {
   "city": "北京",
-  "date": "2026-12-06",
+  "date": "2026-12-07",
   "pollen_concentration": 0.6,
   "concentration_unit": "粒/m³",
   "level": "低",
@@ -26,5 +26,5 @@
       "issue": null
     }
   },
-  "pushed_at": "2026-12-06T10:11:30.782341+08:00"
+  "pushed_at": "2026-12-07T10:10:49.491187+08:00"
 }
