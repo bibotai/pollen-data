@@ -1,7 +1,7 @@
 {
   "city": "北京",
-  "date": "2026-12-09",
-  "pollen_concentration": 0.7,
+  "date": "2026-12-11",
+  "pollen_concentration": 0.8,
   "concentration_unit": "粒/m³",
   "level": "低",
   "categories": {
@@ -9,10 +9,16 @@
     "grass": "低",
     "weed": "低"
   },
-  "active_species": 0,
-  "main_allergens": [],
+  "active_species": 1,
+  "main_allergens": [
+    {
+      "name": "地中海柏木",
+      "peak": 0.6,
+      "level": "低"
+    }
+  ],
   "advice": "花粉浓度低，症状不太可能出现，可正常户外活动",
-  "summary": "北京花粉浓度低(0.7粒/m³)",
+  "summary": "北京花粉浓度低(0.8粒/m³)",
   "source": {
     "name": "pollencount.org",
     "platform": "网页API",
@@ -22,9 +28,9 @@
   "data_quality": {
     "pollencount": {
       "status": "OK",
-      "concentration": 0.7,
+      "concentration": 0.8,
       "issue": null
     }
   },
-  "pushed_at": "2026-12-09T10:10:53.848388+08:00"
+  "pushed_at": "2026-12-11T10:11:18.129947+08:00"
 }
