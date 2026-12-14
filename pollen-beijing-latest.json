@@ -1,7 +1,7 @@
 {
   "city": "北京",
-  "date": "2026-12-13",
-  "pollen_concentration": 0.8,
+  "date": "2026-12-14",
+  "pollen_concentration": 0.9,
   "concentration_unit": "粒/m³",
   "level": "低",
   "categories": {
@@ -18,7 +18,7 @@
     }
   ],
   "advice": "花粉浓度低，症状不太可能出现，可正常户外活动",
-  "summary": "北京花粉浓度低(0.8粒/m³)",
+  "summary": "北京花粉浓度低(0.9粒/m³)",
   "source": {
     "name": "pollencount.org",
     "platform": "网页API",
@@ -28,9 +28,9 @@
   "data_quality": {
     "pollencount": {
       "status": "OK",
-      "concentration": 0.8,
+      "concentration": 0.9,
       "issue": null
     }
   },
-  "pushed_at": "2026-12-13T10:10:44.689195+08:00"
+  "pushed_at": "2026-12-14T10:12:30.127103+08:00"
 }
