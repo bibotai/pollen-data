@@ -1,7 +1,7 @@
 {
   "city": "西安",
-  "date": "2026-12-17",
-  "pollen_concentration": 4.4,
+  "date": "2026-12-18",
+  "pollen_concentration": 4.3,
   "concentration_unit": "粒/m³",
   "level": "低",
   "categories": {
@@ -13,12 +13,12 @@
   "main_allergens": [
     {
       "name": "地中海柏木",
-      "peak": 3.1,
+      "peak": 2.7,
       "level": "低"
     },
     {
       "name": "欧洲榛",
-      "peak": 1.5,
+      "peak": 1.3,
       "level": "低"
     },
     {
@@ -28,7 +28,7 @@
     }
   ],
   "advice": "花粉浓度低，症状不太可能出现，可正常户外活动",
-  "summary": "西安花粉浓度低(4.4粒/m³)",
+  "summary": "西安花粉浓度低(4.3粒/m³)",
   "source": {
     "name": "pollencount.org",
     "platform": "网页API",
@@ -38,9 +38,9 @@
   "data_quality": {
     "pollencount": {
       "status": "OK",
-      "concentration": 4.4,
+      "concentration": 4.3,
       "issue": null
     }
   },
-  "pushed_at": "2026-12-17T10:11:26.045140+08:00"
+  "pushed_at": "2026-12-18T10:11:37.802386+08:00"
 }
