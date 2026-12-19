@@ -1,6 +1,6 @@
 {
   "city": "西安",
-  "date": "2026-12-18",
+  "date": "2026-12-19",
   "pollen_concentration": 4.3,
   "concentration_unit": "粒/m³",
   "level": "低",
@@ -13,12 +13,12 @@
   "main_allergens": [
     {
       "name": "地中海柏木",
-      "peak": 2.7,
+      "peak": 3.1,
       "level": "低"
     },
     {
       "name": "欧洲榛",
-      "peak": 1.3,
+      "peak": 1.4,
       "level": "低"
     },
     {
@@ -42,5 +42,5 @@
       "issue": null
     }
   },
-  "pushed_at": "2026-12-18T10:11:37.802386+08:00"
+  "pushed_at": "2026-12-19T10:10:34.036174+08:00"
 }
