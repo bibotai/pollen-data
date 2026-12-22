@@ -1,7 +1,7 @@
 {
   "city": "西安",
-  "date": "2026-12-21",
-  "pollen_concentration": 5.1,
+  "date": "2026-12-22",
+  "pollen_concentration": 5.5,
   "concentration_unit": "粒/m³",
   "level": "低",
   "categories": {
@@ -9,26 +9,31 @@
     "grass": "低",
     "weed": "低"
   },
-  "active_species": 3,
+  "active_species": 4,
   "main_allergens": [
     {
       "name": "地中海柏木",
-      "peak": 3.7,
+      "peak": 4.1,
       "level": "低"
     },
     {
       "name": "欧洲榛",
-      "peak": 1.5,
+      "peak": 1.6,
       "level": "低"
     },
     {
       "name": "墙草",
+      "peak": 0.8,
+      "level": "低"
+    },
+    {
+      "name": "欧洲桤木",
       "peak": 0.7,
       "level": "低"
     }
   ],
   "advice": "花粉浓度低，症状不太可能出现，可正常户外活动",
-  "summary": "西安花粉浓度低(5.1粒/m³)",
+  "summary": "西安花粉浓度低(5.5粒/m³)",
   "source": {
     "name": "pollencount.org",
     "platform": "网页API",
@@ -38,9 +43,9 @@
   "data_quality": {
     "pollencount": {
       "status": "OK",
-      "concentration": 5.1,
+      "concentration": 5.5,
       "issue": null
     }
   },
-  "pushed_at": "2026-12-21T10:10:45.856151+08:00"
+  "pushed_at": "2026-12-22T10:11:20.998643+08:00"
 }
