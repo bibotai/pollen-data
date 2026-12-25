@@ -1,7 +1,7 @@
 {
   "city": "西安",
-  "date": "2026-12-24",
-  "pollen_concentration": 6.8,
+  "date": "2026-12-25",
+  "pollen_concentration": 7.7,
   "concentration_unit": "粒/m³",
   "level": "低",
   "categories": {
@@ -13,17 +13,17 @@
   "main_allergens": [
     {
       "name": "地中海柏木",
-      "peak": 5.6,
+      "peak": 5.2,
       "level": "低"
     },
     {
       "name": "欧洲榛",
-      "peak": 2.0,
+      "peak": 2.1,
       "level": "低"
     },
     {
       "name": "欧洲桤木",
-      "peak": 0.9,
+      "peak": 1.0,
       "level": "低"
     },
     {
@@ -33,18 +33,34 @@
     }
   ],
   "advice": "花粉浓度低，症状不太可能出现，可正常户外活动",
-  "summary": "西安花粉浓度低(6.8粒/m³)",
+  "summary": "西安花粉浓度低(7.7粒/m³)",
   "source": {
     "name": "pollencount.org",
+    "platform": "网页API",
     "url": "https://pollencount.org/pollen/zh/china/xian/",
     "original_unit": "粒/m³"
   },
   "data_quality": {
     "pollencount": {
       "status": "OK",
-      "concentration": 6.8,
+      "concentration": 7.7,
       "issue": null
+    },
+    "qinshi": {
+      "status": "skipped",
+      "concentration": null,
+      "issue": "P1 pollencount 正常，按优先级跳过回落"
+    },
+    "fendu": {
+      "status": "skipped",
+      "concentration": null,
+      "issue": "P1 pollencount 正常，按优先级跳过回落"
+    },
+    "tuxm": {
+      "status": "skipped",
+      "concentration": null,
+      "issue": "P1 pollencount 正常，按优先级跳过回落"
     }
   },
-  "pushed_at": "2026-12-24T10:11:58.137033+08:00"
+  "pushed_at": "2026-12-25T10:10:56.456942+08:00"
 }
