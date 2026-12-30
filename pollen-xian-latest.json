@@ -1,51 +1,25 @@
 {
   "city": "西安",
-  "date": "2026-12-29",
-  "pollen_concentration": 10.1,
+  "date": "2026-12-30",
+  "pollen_concentration": 10.9,
   "concentration_unit": "粒/m³",
   "level": "低",
-  "categories": {
-    "tree": "低",
-    "grass": "低",
-    "weed": "低"
-  },
+  "categories": {"tree": "低", "grass": "低", "weed": "低"},
   "active_species": 4,
   "main_allergens": [
-    {
-      "name": "地中海柏木",
-      "peak": 8.7,
-      "level": "低"
-    },
-    {
-      "name": "欧洲榛",
-      "peak": 2.5,
-      "level": "低"
-    },
-    {
-      "name": "欧洲桤木",
-      "peak": 1.7,
-      "level": "低"
-    },
-    {
-      "name": "墙草",
-      "peak": 1.2,
-      "level": "低"
-    }
+    {"name": "地中海柏木", "peak": 8.8, "level": "低"},
+    {"name": "欧洲榛", "peak": 2.6, "level": "低"},
+    {"name": "欧洲桤木", "peak": 1.7, "level": "低"},
+    {"name": "墙草", "peak": 1.2, "level": "低"}
   ],
-  "advice": "花粉浓度低，症状不太可能出现，可正常户外活动",
-  "summary": "西安花粉浓度低(10.1粒/m³)",
-  "source": {
-    "name": "pollencount.org",
-    "platform": "网页API",
-    "url": "https://pollencount.org/pollen/zh/china/xian/",
-    "original_unit": "粒/m³"
-  },
+  "advice": "等级低，正常外出无需防护；敏感体质可留意柏木、榛、桤木花粉。",
+  "summary": "西安花粉浓度 10.9 粒/m³，等级低，可放心出行。",
+  "source": {"name": "pollencount.org", "platform": "网页API", "url": "https://pollencount.org/pollen/zh/china/xian/", "original_unit": "粒/m³"},
   "data_quality": {
-    "pollencount": {
-      "status": "OK",
-      "concentration": 10.1,
-      "issue": null
-    }
+    "pollencount": {"status": "✅", "concentration": 10.9, "quality": "高"},
+    "qinshi": {"status": "未启用", "concentration": null, "quality": null},
+    "fendu": {"status": "未启用", "concentration": null, "quality": null},
+    "tuxm": {"status": "未启用", "concentration": null, "quality": null}
   },
-  "pushed_at": "2026-12-29T10:11:04.831436+08:00"
+  "pushed_at": "2026-12-30T10:10:23+08:00"
 }
