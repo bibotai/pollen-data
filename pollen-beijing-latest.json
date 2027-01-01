@@ -1,23 +1,23 @@
 {
   "city": "北京",
-  "date": "2026-12-31",
-  "pollen_concentration": 2.9,
+  "date": "2027-01-01",
+  "pollen_concentration": 3.3,
   "concentration_unit": "粒/m³",
   "level": "低",
   "categories": {"tree": "低", "grass": "低", "weed": "低"},
   "active_species": 2,
   "main_allergens": [
-    {"name": "地中海柏木", "peak": 2.5, "level": "低"},
-    {"name": "墙草", "peak": 0.7, "level": "低"}
+    {"name": "地中海柏木", "peak": 2.8, "level": "低"},
+    {"name": "墙草", "peak": 0.8, "level": "低"}
   ],
   "advice": "等级低，正常外出无需防护；敏感体质可留意柏木花粉。",
-  "summary": "北京花粉浓度 2.9 粒/m³，等级低，可放心出行。",
+  "summary": "北京花粉浓度 3.3 粒/m³，等级低，可放心出行。",
   "source": {"name": "pollencount.org", "platform": "网页API", "url": "https://pollencount.org/pollen/zh/china/beijing/", "original_unit": "粒/m³"},
   "data_quality": {
-    "pollencount": {"status": "✅", "concentration": 2.9, "quality": "高"},
+    "pollencount": {"status": "✅", "concentration": 3.3, "quality": "高"},
     "qinshi": {"status": "未启用", "concentration": null, "quality": null},
     "fendu": {"status": "未启用", "concentration": null, "quality": null},
     "tuxm": {"status": "未启用", "concentration": null, "quality": null}
   },
-  "pushed_at": "2026-12-31T10:10:27+08:00"
+  "pushed_at": "2027-01-01T10:10:23+08:00"
 }
